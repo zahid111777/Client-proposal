@@ -1,0 +1,24 @@
+# Environment & secrets
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+*secret*
+
+# Private docs
+code_explainer.md
+copilot promp.md
+copilot prompt.md
+
+__pycache__/
+*.py[cod]
+node_modules/
+.next/
+uploads/
+*.log
+.venv/
+venv/
